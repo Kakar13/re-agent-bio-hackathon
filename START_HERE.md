@@ -116,7 +116,7 @@ git push -u origin HEAD
 | [docs/SETUP.md](docs/SETUP.md) | Full teammate setup (troubleshooting, Cursor MCP, etc.) |
 | [SPONSORS.md](SPONSORS.md) | Co-hosts & sponsors — use them in the demo |
 | [AGENTS.md](AGENTS.md) | Rules for Pi / agents |
-| [README.md](README.md) | Tracks, schedule, Paperclip cheatsheet |
+| [README.md](README.md) | What CHAO is, results, and how to run it |
 
 ## Tracks (pick one)
 
